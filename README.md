@@ -1,6 +1,5 @@
 # 🌐 Curriculum Vitae - Leo Wahata
 
-
 [![Demo](https://img.shields.io/badge/Demo-Live-green?style=for-the-badge)](https://leowahatta.github.io/CV_LeoWahatta)
 
 Selamat datang di personal web CV saya!  
@@ -12,41 +11,37 @@ Web ini dirancang sebagai landing page profesional untuk menampilkan pengalaman,
 
 ## 🆕 What's New
 
-### 🎨 Theme Switcher & Catppuccin Palette
-- **Theme Toggle**: Slider tema di navbar untuk beralih antara Dark Mode (Mocha) dan Light Mode (Latte)
-- **Catppuccin Mocha** (Dark): Warna dominan `#1e1e2e` dengan accent oranye `#fab387`
-- **Catppuccin Latte** (Light): Warna dominan `#f4ede8` dengan accent cokelat `#df8e1d`
-- Pilihan tema tersimpan otomatis di browser (localStorage)
-- Icon dark mode (🌙) dan light mode (☀️) untuk indikator visual
-- Terintegrasi responsif dengan hamburger menu di mobile
+### 🎬 Sci-Fi Loading Screen
+- **Hexagon Spinner** dengan animasi rotate & pulse effects
+- **Progress Bar** dengan gradient glow
+- **Console-Style Boot Text** untuk kesan futuristik
+- **Scan Line Overlay** untuk retro aesthetic
+- **Percentage Counter** yang sync dengan progress bar
+- Auto-dismiss setelah 3.3 detik
 
-### 🔍 SEO Optimized
-- Meta tag `description`, `keywords`, dan `author` untuk search engine
-- Open Graph & Twitter Card untuk pratinjau sosial media
-- JSON-LD structured data (`schema.org`) untuk Google Rich Results
+### 🌌 Interactive 3D Galaxy Background
+- **Three.js Galaxy** dengan 90,000 particles
+- **Parallax Scroll Effect** yang responsif terhadap posisi scroll
+- **Dynamic Rotation** berdasarkan elapsed time
+- **Color Gradients** dari inner core hingga outer branches
+- **Fog Effect** untuk depth perception
+- **Smooth Animation** dengan 60 FPS performance
 
-### 🖼️ Social Media Thumbnail
-- Pratinjau link kini menampilkan gambar khusus saat dibagikan ke WhatsApp, LinkedIn, dan Twitter
-- File `Thumbnail.jpg` tersedia di folder `/img`
-
-### 🧠 Favicon Professional
-- Favicon "LW" modern dengan latar gelap telah ditambahkan
-- File tersedia sebagai `icon.png` di folder `/img`
-
-### 🎨 Desain Responsif & Minimalis
-- Tampilan gelap modern dengan aksen merah
-- Navigasi adaptif untuk mobile dan desktop
-- Animasi smooth menggunakan AOS (Animate On Scroll)
+### 🎨 Catppuccin Mocha Dark Theme
+- **Premium Color Palette** dengan aksen mauve dan peach
+- **Backdrop Blur Effects** untuk modern glassmorphism
+- **Smooth Transitions** pada semua hover states
+- **Consistent Design System** di semua komponen
 
 ---
 
 ## ✨ Fitur Utama
 
 - Profil lengkap dan ringkas (About, Pengalaman, Pendidikan, Skills, Organisasi)
-- Mobile-first design
-- Smooth scrolling antar section
+- Mobile-first design dengan hamburger menu adaptif
+- Smooth scrolling antar section dengan AOS animations
 - Ikon sosial terintegrasi (Email, LinkedIn, GitHub)
-
+- Fully responsive layout untuk semua device sizes
 
 ---
 
@@ -55,6 +50,7 @@ Web ini dirancang sebagai landing page profesional untuk menampilkan pengalaman,
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js)
 ![Font Awesome](https://img.shields.io/badge/Font_Awesome-528DD7?style=flat-square&logo=font-awesome&logoColor=white)
 ![Google Fonts](https://img.shields.io/badge/Google_Fonts-4285F4?style=flat-square&logo=google-fonts&logoColor=white)
 ![AOS.js](https://img.shields.io/badge/AOS.js-000000?style=flat-square)
@@ -65,9 +61,9 @@ Web ini dirancang sebagai landing page profesional untuk menampilkan pengalaman,
 
 - 📧 Email: wahata.leo@gmail.com  
 - 🔗 LinkedIn: [leowahata](https://www.linkedin.com/in/leowahata)  
-- 💻 GitHub: [leowahata](https://github.com/leowahatta)
+- 💻 GitHub: [leowahatta](https://github.com/leowahatta)
 
 ---
 
-> Dibuat dan dikelola oleh Leo Wahata — 2025  
+> Dibuat dan dikelola oleh Leo Wahata — 2026  
 > Terinspirasi oleh semangat profesionalisme dan ketertarikan pada bidang data & statistik.
