@@ -1,685 +1,470 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Curriculum Vitae - Leo Wahata</title>
-  
-  <meta name="description" content="Curriculum Vitae Leo Wahata - Berpengalaman di bidang kas dan logistik, dengan minat pada data dan statistik.">
-  <meta name="keywords" content="Leo Wahata, Curriculum Vitae, CV, Admin Kas, Statistik, Data Analyst, Logistik, Profesional Indonesia">
-  <meta name="author" content="Leo Wahata">
-  <link rel="canonical" href="https://leowahatta.github.io/CV_LeoWahatta/">
-
-  <meta property="og:title" content="Curriculum Vitae - Leo Wahata">
-  <meta property="og:description" content="Berpengalaman di bidang kas dan logistik, dengan minat pada data dan statistik.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://leowahatta.github.io/CV_LeoWahatta/">
-  <meta property="og:image" content="https://leowahatta.github.io/CV_LeoWahatta/img/Thumbnail.jpg">
-  <meta property="og:site_name" content="Leo Wahata CV">
-
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Curriculum Vitae - Leo Wahata">
-  <meta name="twitter:description" content="Berpengalaman di bidang kas dan logistik, dengan minat pada data dan statistik.">
-  <meta name="twitter:image" content="https://leowahatta.github.io/CV_LeoWahatta/img/Thumbnail.png">
-
-  <link rel="icon" type="image/png" href="https://leowahatta.github.io/CV_LeoWahatta/img/icon.png">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Leo Wahata",
-    "url": "https://leowahatta.github.io/CV_LeoWahatta/",
-    "sameAs": [
-      "https://www.linkedin.com/in/leowahata",
-      "https://github.com/leowahatta"
-    ],
-    "jobTitle": "Admin Kas & Data Enthusiast",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "PT Baraka Sarana Tama"
-    }
-  }
-  </script>
-
-  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-
-  <style>
-    /* =============================================
-       CATPPUCCIN MOCHA PALETTE
-    ============================================= */
-    :root {
-      /* Catppuccin Mocha Base Colors */
-      --ctp-rosewater: #f5e0dc;
-      --ctp-flamingo:  #f2cdcd;
-      --ctp-pink:      #f5c2e7;
-      --ctp-mauve:     #cba6f7;
-      --ctp-red:       #f38ba8;
-      --ctp-maroon:    #eba0ac;
-      --ctp-peach:     #fab387;
-      --ctp-yellow:    #f9e2af;
-      --ctp-green:     #a6e3a1;
-      --ctp-teal:      #94e2d5;
-      --ctp-sky:       #89dceb;
-      --ctp-sapphire:  #74c7ec;
-      --ctp-blue:      #89b4fa;
-      --ctp-lavender:  #b4befe;
-      --ctp-text:      #cdd6f4;
-      --ctp-subtext1:  #bac2de;
-      --ctp-subtext0:  #a6adc8;
-      --ctp-overlay2:  #9399b2;
-      --ctp-overlay1:  #7f849c;
-      --ctp-overlay0:  #6c7086;
-      --ctp-surface2:  #585b70;
-      --ctp-surface1:  #45475a;
-      --ctp-surface0:  #313244;
-      --ctp-base:      #1e1e2e;
-      --ctp-mantle:    #181825;
-      --ctp-crust:     #11111b;
-
-      /* Semantic mappings */
-      --bg-color:      var(--ctp-crust);
-      --text-color:    var(--ctp-text);
-      --accent-color:  var(--ctp-mauve);
-      --accent2-color: var(--ctp-peach);
-      --card-bg:       rgba(30, 30, 46, 0.72);
-      --border-radius: 10px;
-      --max-width:     1100px;
-      --font-mono:     'Share Tech Mono', monospace;
-      --font-body:     'Outfit', sans-serif;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: var(--font-body);
-      background-color: var(--bg-color);
-      color: var(--text-color);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    /* =============================================
-       SCI-FI LOADING SCREEN
-    ============================================= */
-    #loader {
-      position: fixed;
-      inset: 0;
-      background: var(--ctp-crust);
-      z-index: 9999;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 28px;
-      transition: opacity 0.7s ease, visibility 0.7s ease;
-    }
-
-    #loader.hidden {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-
-    /* Scan line overlay on loader */
-    #loader::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: repeating-linear-gradient(
-        0deg,
-        transparent,
-        transparent 2px,
-        rgba(203, 166, 247, 0.03) 2px,
-        rgba(203, 166, 247, 0.03) 4px
-      );
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    /* Horizontal scan beam */
-    #loader::after {
-      content: '';
-      position: absolute;
-      left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--ctp-mauve), transparent);
-      opacity: 0.6;
-      animation: scanbeam 2s linear infinite;
-      z-index: 2;
-    }
-
-    @keyframes scanbeam {
-      0%   { top: -2px; }
-      100% { top: 100%; }
-    }
-
-    .loader-inner {
-      position: relative;
-      z-index: 3;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 28px;
-    }
-
-    /* Hexagon ring spinner */
-    .hex-ring {
-      position: relative;
-      width: 100px;
-      height: 100px;
-    }
-
-    .hex-ring svg {
-      width: 100%;
-      height: 100%;
-      animation: spin-slow 4s linear infinite;
-    }
-
-    @keyframes spin-slow {
-      to { transform: rotate(360deg); }
-    }
-
-    .hex-ring svg .outer-ring {
-      stroke: var(--ctp-mauve);
-      fill: none;
-      stroke-width: 1.5;
-      stroke-dasharray: 8 4;
-      animation: spin-slow 3s linear infinite reverse;
-    }
-
-    .hex-ring svg .inner-hex {
-      stroke: var(--ctp-peach);
-      fill: rgba(203, 166, 247, 0.06);
-      stroke-width: 1;
-    }
-
-    .hex-ring svg .core-dot {
-      fill: var(--ctp-sky);
-      animation: pulse-dot 1.2s ease-in-out infinite;
-    }
-
-    @keyframes pulse-dot {
-      0%, 100% { r: 4; opacity: 1; }
-      50%       { r: 6; opacity: 0.5; }
-    }
-
-    /* Corner brackets */
-    .loader-bracket {
-      position: absolute;
-      width: 110px;
-      height: 110px;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-    }
-
-    .loader-bracket::before,
-    .loader-bracket::after {
-      content: '';
-      position: absolute;
-      width: 18px;
-      height: 18px;
-      border-color: var(--ctp-sky);
-      border-style: solid;
-      opacity: 0.7;
-    }
-
-    .loader-bracket::before {
-      top: 0; left: 0;
-      border-width: 2px 0 0 2px;
-    }
-
-    .loader-bracket::after {
-      bottom: 0; right: 0;
-      border-width: 0 2px 2px 0;
-    }
-
-    /* Boot text lines */
-    .loader-text-block {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--ctp-overlay2);
-      text-align: left;
-      width: 320px;
-      line-height: 1.7;
-    }
-
-    .loader-line {
-      opacity: 0;
-      transform: translateX(-6px);
-      animation: lineappear 0.4s forwards;
-    }
-
-    .loader-line .label { color: var(--ctp-mauve); }
-    .loader-line .ok    { color: var(--ctp-green); }
-    .loader-line .val   { color: var(--ctp-peach); }
-    .loader-line .dim   { color: var(--ctp-surface2); }
-
-    @keyframes lineappear {
-      to { opacity: 1; transform: translateX(0); }
-    }
-
-    /* Stagger delays */
-    .loader-line:nth-child(1)  { animation-delay: 0.1s; }
-    .loader-line:nth-child(2)  { animation-delay: 0.4s; }
-    .loader-line:nth-child(3)  { animation-delay: 0.75s; }
-    .loader-line:nth-child(4)  { animation-delay: 1.1s; }
-    .loader-line:nth-child(5)  { animation-delay: 1.45s; }
-    .loader-line:nth-child(6)  { animation-delay: 1.8s; }
-    .loader-line:nth-child(7)  { animation-delay: 2.1s; }
-    .loader-line:nth-child(8)  { animation-delay: 2.4s; }
-
-    /* Progress bar */
-    .loader-bar-wrap {
-      width: 320px;
-      height: 3px;
-      background: var(--ctp-surface0);
-      border-radius: 2px;
-      overflow: hidden;
-    }
-
-    .loader-bar-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--ctp-mauve), var(--ctp-sky));
-      border-radius: 2px;
-      animation: fillbar 2.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s forwards;
-      box-shadow: 0 0 8px var(--ctp-mauve);
-    }
-
-    @keyframes fillbar {
-      0%   { width: 0%; }
-      30%  { width: 35%; }
-      60%  { width: 68%; }
-      85%  { width: 90%; }
-      100% { width: 100%; }
-    }
-
-    .loader-status {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      color: var(--ctp-overlay1);
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      animation: blink-cursor 0.8s step-end infinite;
-    }
-
-    @keyframes blink-cursor {
-      50% { opacity: 0; }
-    }
-
-    /* =============================================
-       GALAXY CANVAS (untouched)
-    ============================================= */
-    #canvas-container {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100vw; height: 100vh;
-      z-index: -1;
-      pointer-events: none;
-    }
-
-    /* =============================================
-       NAV
-    ============================================= */
-    nav {
-      background-color: rgba(17, 17, 27, 0.75);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      padding: 15px 0;
-      border-bottom: 1px solid rgba(203, 166, 247, 0.1);
-    }
-
-    .nav-container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      max-width: var(--max-width);
-      margin: auto;
-      padding: 0 20px;
-    }
-
-    .logo {
-      font-family: var(--font-mono);
-      font-weight: 400;
-      font-size: 1.1rem;
-      color: var(--ctp-mauve);
-      letter-spacing: 2px;
-    }
-
-    .logo::before { content: '> '; color: var(--ctp-peach); }
-
-    .hamburger {
-      display: none;
-      font-size: 1.5rem;
-      cursor: pointer;
-      color: var(--text-color);
-    }
-
-    .nav-links { display: flex; gap: 30px; }
-
-    .nav-links a {
-      font-family: var(--font-mono);
-      font-size: 0.85rem;
-      color: var(--ctp-subtext0);
-      text-decoration: none;
-      letter-spacing: 0.05em;
-      transition: color 0.3s;
-      position: relative;
-    }
-
-    .nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: -4px; left: 0;
-      width: 0; height: 1px;
-      background: var(--ctp-mauve);
-      transition: width 0.3s;
-    }
-
-    .nav-links a:hover { color: var(--ctp-mauve); }
-    .nav-links a:hover::after { width: 100%; }
-
-    @media (max-width: 768px) {
-      .hamburger { display: block; }
-      .nav-links {
-        display: none;
-        flex-direction: column;
-        background-color: rgba(17, 17, 27, 0.97);
-        backdrop-filter: blur(10px);
-        position: absolute;
-        top: 60px; right: 0;
-        width: 100%;
-        text-align: center;
-        padding: 20px 0;
-        z-index: 999;
-        border-bottom: 1px solid rgba(203, 166, 247, 0.1);
-      }
-      .nav-links.active { display: flex; }
-    }
-
-    /* =============================================
-       HEADER
-    ============================================= */
-    header {
-      padding: 150px 20px 100px;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 3.5rem;
-      font-weight: 700;
-      margin-bottom: 15px;
-      letter-spacing: -1px;
-      color: var(--ctp-text);
-      text-shadow: 0 0 40px rgba(203, 166, 247, 0.25);
-    }
-
-    header h1 span {
-      color: var(--ctp-mauve);
-    }
-
-    header p {
-      color: var(--ctp-subtext1);
-      max-width: 650px;
-      margin: 0 auto 30px;
-      font-size: 1.05rem;
-      text-shadow: 0 2px 10px rgba(0,0,0,0.8);
-    }
-
-    /* =============================================
-       SECTIONS
-    ============================================= */
-    section {
-      max-width: var(--max-width);
-      margin: auto;
-      padding: 60px 20px;
-    }
-
-    .section-title {
-      font-family: var(--font-mono);
-      font-size: 1.4rem;
-      color: var(--ctp-mauve);
-      margin-bottom: 40px;
-      position: relative;
-      letter-spacing: 0.05em;
-    }
-
-    .section-title::before {
-      content: '// ';
-      color: var(--ctp-overlay1);
-    }
-
-    .section-title::after {
-      content: '';
-      display: block;
-      width: 60px;
-      height: 2px;
-      background: linear-gradient(90deg, var(--ctp-mauve), transparent);
-      margin-top: 10px;
-    }
-
-    /* =============================================
-       CARDS
-    ============================================= */
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 24px;
-    }
-
-    .card {
-      background: rgba(30, 30, 46, 0.7);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid rgba(203, 166, 247, 0.08);
-      border-radius: var(--border-radius);
-      padding: 26px;
-      box-shadow: 0 8px 32px rgba(17, 17, 27, 0.4);
-      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* Subtle top-left glow line */
-    .card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0;
-      width: 40px; height: 2px;
-      background: var(--ctp-mauve);
-      opacity: 0;
-      transition: opacity 0.3s, width 0.4s;
-    }
-
-    .card:hover {
-      border-color: rgba(203, 166, 247, 0.25);
-      transform: translateY(-5px);
-      box-shadow: 0 16px 40px rgba(17,17,27,0.5), 0 0 20px rgba(203,166,247,0.06);
-    }
-
-    .card:hover::before {
-      opacity: 1;
-      width: 100%;
-    }
-
-    .card i {
-      font-size: 1.6rem;
-      margin-bottom: 14px;
-      color: var(--ctp-peach);
-    }
-
-    .card h3 {
-      font-size: 1.1rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-      color: var(--ctp-text);
-    }
-
-    .card p { color: var(--ctp-subtext0); }
-
-    .card ul {
-      padding-left: 18px;
-      color: var(--ctp-subtext0);
-    }
-
-    .card ul li { margin-bottom: 6px; }
-    .card ul li strong { color: var(--ctp-sky); }
-
-    /* =============================================
-       EDUCATION / TIMELINE CARDS
-    ============================================= */
-    .education-card {
-      background: rgba(30, 30, 46, 0.68);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid rgba(203, 166, 247, 0.08);
-      border-left: 3px solid var(--ctp-mauve);
-      padding: 22px 26px;
-      border-radius: var(--border-radius);
-      margin-bottom: 18px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
-      transition: all 0.3s;
-    }
-
-    .education-card:hover {
-      border-left-color: var(--ctp-peach);
-      background: rgba(40, 38, 60, 0.8);
-    }
-
-    .education-card h3 {
-      margin-bottom: 5px;
-      color: var(--ctp-lavender);
-      font-weight: 600;
-    }
-
-    .education-card p { color: var(--ctp-subtext0); font-size: 0.95rem; }
-
-    /* Accent date label */
-    .date-label {
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      color: var(--ctp-peach);
-      font-weight: 400;
-      margin-bottom: 6px;
-    }
-
-    /* =============================================
-       CONTACT
-    ============================================= */
-    .contact-links {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      font-size: 1rem;
-      margin-top: 20px;
-      flex-wrap: wrap;
-    }
-
-    .contact-links a {
-      background: rgba(30, 30, 46, 0.7);
-      padding: 12px 28px;
-      border-radius: 30px;
-      border: 1px solid rgba(203, 166, 247, 0.18);
-      color: var(--ctp-subtext1);
-      transition: all 0.3s;
-      text-decoration: none;
-      backdrop-filter: blur(5px);
-      font-family: var(--font-mono);
-      font-size: 0.85rem;
-      letter-spacing: 0.05em;
-    }
-
-    .contact-links a:hover {
-      color: var(--ctp-crust);
-      background: var(--ctp-mauve);
-      border-color: var(--ctp-mauve);
-      box-shadow: 0 0 20px rgba(203, 166, 247, 0.35);
-      transform: translateY(-2px);
-    }
-
-    /* =============================================
-       FOOTER
-    ============================================= */
-    footer {
-      text-align: center;
-      padding: 40px;
-      color: var(--ctp-overlay0);
-      font-size: 0.85rem;
-      font-family: var(--font-mono);
-      border-top: 1px solid rgba(203, 166, 247, 0.07);
-      margin-top: 5px;
-      letter-spacing: 0.05em;
-    }
-
-    footer span { color: var(--ctp-mauve); }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curriculum Vitae - Leo Wahata</title>
+<meta name="description"> sampai </script> milik JSON-LD ===== -->
+<meta name="description" content="CV Leo Wahata - IT Support dan Administrasi Sistem, berpengalaman di administrasi keuangan dan operasional.">
+<meta name="keywords" content="Leo Wahata, CV, IT Support, System Administrator, Linux, Teknisi Komputer, Digital Office, Pekalongan">
+<meta name="author" content="Leo Wahata">
+<link rel="canonical" href="https://leowahatta.github.io/CV_LeoWahatta/">
+<meta property="og:title" content="Curriculum Vitae - Leo Wahata">
+<meta property="og:description" content="IT Support dan Administrasi Sistem, berpengalaman di administrasi keuangan dan operasional.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://leowahatta.github.io/CV_LeoWahatta/">
+<meta property="og:image" content="https://leowahatta.github.io/CV_LeoWahatta/img/Thumbnail.jpg">
+<meta property="og:site_name" content="Leo Wahata CV">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curriculum Vitae - Leo Wahata">
+<meta name="twitter:description" content="IT Support dan Administrasi Sistem, berpengalaman di administrasi keuangan dan operasional.">
+<meta name="twitter:image" content="https://leowahatta.github.io/CV_LeoWahatta/img/Thumbnail.jpg">
+<link rel="icon" type="image/png" href="https://leowahatta.github.io/CV_LeoWahatta/img/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Leo Wahata",
+  "url": "https://leowahatta.github.io/CV_LeoWahatta/",
+  "sameAs": ["https://www.linkedin.com/in/leowahata", "https://github.com/leowahatta"],
+  "jobTitle": "IT Support & System Administrator"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<style>
+:root{--ctp-mauve:#cba6f7;--ctp-peach:#fab387;--ctp-green:#a6e3a1;--ctp-teal:#94e2d5;--ctp-sky:#89dceb;--ctp-lavender:#b4befe;--ctp-text:#cdd6f4;--ctp-subtext1:#bac2de;--ctp-subtext0:#a6adc8;--ctp-overlay2:#9399b2;--ctp-overlay0:#6c7086;--ctp-surface2:#585b70;--ctp-surface0:#313244;--ctp-crust:#11111b;--mono:'Share Tech Mono',monospace}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--ctp-crust);color:var(--ctp-text);line-height:1.6;overflow-x:hidden}
+#loader{position:fixed;inset:0;z-index:9999;background:var(--ctp-crust);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:.7s}
+#loader.hidden{opacity:0;visibility:hidden}
+#loader:after{content:'';position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--ctp-mauve),transparent);animation:beam 2s linear infinite}
+@keyframes beam{from{top:0}to{top:100%}}
+.hex{width:100px;animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.boot{font:.72rem/1.7 var(--mono);color:var(--ctp-overlay2);width:min(320px,90vw)}
+.boot div{opacity:0;animation:show .4s forwards}@keyframes show{to{opacity:1}}
+.boot div:nth-child(2){animation-delay:.5s}.boot div:nth-child(3){animation-delay:1s}.boot div:nth-child(4){animation-delay:1.5s}.boot div:nth-child(5){animation-delay:2s}.boot div:nth-child(6){animation-delay:2.4s}
+.boot b{font-weight:400;color:var(--ctp-green)}
+.bar{width:min(320px,90vw);height:3px;background:var(--ctp-surface0)}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ctp-mauve),var(--ctp-sky));animation:fill 2.8s forwards}@keyframes fill{from{width:0}to{width:100%}}
+#canvas-container{position:fixed;inset:0;z-index:-1;pointer-events:none}
+nav{position:sticky;top:0;z-index:1000;padding:15px 0;background:rgba(17,17,27,.75);backdrop-filter:blur(12px);border-bottom:1px solid rgba(203,166,247,.1)}
+.nav-container{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:auto;padding:0 20px}
+.logo{font:1.1rem var(--mono);color:var(--ctp-mauve);letter-spacing:2px}.logo:before{content:'> ';color:var(--ctp-peach)}
+.hamburger{display:none;font-size:1.5rem;cursor:pointer}
+.nav-links{display:flex;gap:30px}.nav-links a{font:.85rem var(--mono);color:var(--ctp-subtext0);text-decoration:none}.nav-links a:hover{color:var(--ctp-mauve)}
+@media(max-width:768px){.hamburger{display:block}.nav-links{display:none;position:absolute;top:100%;left:0;width:100%;flex-direction:column;text-align:center;padding:20px 0;background:rgba(17,17,27,.97)}.nav-links.active{display:flex}header h1{font-size:2.6rem}}
+header{padding:150px 20px 100px;text-align:center}header h1{font-size:3.5rem;text-shadow:0 0 40px rgba(203,166,247,.25)}header h1 span{color:var(--ctp-mauve)}
+header p{color:var(--ctp-subtext1);max-width:650px;margin:15px auto 0}
+section{max-width:1100px;margin:auto;padding:60px 20px;scroll-margin-top:50px}
+.section-title{font:1.4rem var(--mono);color:var(--ctp-mauve);margin-bottom:40px}.section-title:before{content:'// ';color:var(--ctp-overlay0)}
+.section-title:after{content:'';display:block;width:60px;height:2px;margin-top:10px;background:linear-gradient(90deg,var(--ctp-mauve),transparent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px}
+.card,.education-card{background:rgba(30,30,46,.7);backdrop-filter:blur(10px);border:1px solid rgba(203,166,247,.08);border-radius:10px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:rgba(203,166,247,.3)}
+.card i{font-size:1.6rem;color:var(--ctp-peach);margin-bottom:14px}.card h3{font-size:1.1rem;margin-bottom:10px}.card p,.education-card p{color:var(--ctp-subtext0)}
+.education-card{border-left:3px solid var(--ctp-mauve);margin-bottom:18px}.education-card:hover{border-left-color:var(--ctp-peach)}.education-card h3{color:var(--ctp-lavender)}
+.date-label{font:.8rem var(--mono);margin-bottom:6px}p.date-label{color:var(--ctp-peach)}
+.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:20px}
+.contact-links a{font:.85rem var(--mono);color:var(--ctp-subtext1);text-decoration:none;padding:12px 28px;border-radius:30px;border:1px solid rgba(203,166,247,.18);background:rgba(30,30,46,.7)}.contact-links a:hover{background:var(--ctp-mauve);color:var(--ctp-crust)}
+footer{text-align:center;padding:40px;color:var(--ctp-overlay0);font:.85rem var(--mono)}footer span{color:var(--ctp-mauve)}
+</style>
 </head>
 <body>
+<div id="loader">
+<svg class="hex" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="44" stroke="#cba6f7" stroke-dasharray="8 4"/><polygon points="50,14 80,32 80,68 50,86 20,68 20,32" stroke="#fab387"/><circle cx="50" cy="50" r="5" fill="#89dceb"/></svg>
+<div class="boot"><div>[SYS] INITIALIZING CV_MODULE_v2.6</div><div>[GFX] RENDERING GALAXY MESH <b>✓</b></div><div>[MOD] KOMPILING PENGALAMAN KERJA <b>✓</b></div><div>[MOD] KOMPILING RIWAYAT PENDIDIKAN <b>✓</b></div><div>[SEC] HANDSHAKE AUTHENTICATED <b>LEO_WAHATA</b></div><div>[SYS] BOOT SEQUENCE COMPLETE <b>██</b></div></div>
+<div class="bar"><i></i></div></div>
+<div id="canvas-container"></div>
+<nav><div class="nav-container"><div class="logo">leo.wahata</div><div class="hamburger"><i class="fas fa-bars"></i></div><div class="nav-links"><a href="#about">tentang</a><a href="#pengalaman">pengalaman</a><a href="#pendidikan">pendidikan</a><a href="#pelatihan">pelatihan</a><a href="#skills">keahlian</a><a href="#contact">kontak</a></div></div></nav>
+<header> sampai tepat sebelum <footer> ===== -->
+<header>
+  <h1 data-aos="fade-up"><span>Leo</span> Wahata</h1>
+  <p data-aos="fade-up" data-aos-delay="200">IT Support dan Administrasi Sistem, dengan pengalaman di administrasi keuangan dan operasional. Berbasis di Pekalongan, Jawa Tengah.</p>
+</header>
 
-  <!-- =============================================
-       SCI-FI LOADING SCREEN
-  ============================================= -->
-  <div id="loader">
-    <div class="loader-inner">
-      <div style="position:relative; width:100px; height:100px;">
-        <!-- Bracket corners -->
-        <div class="loader-bracket"></div>
-        <!-- Hex ring SVG -->
-        <div class="hex-ring">
-          <svg viewBox="0 0 100 100">
-            <!-- Outer dashed ring -->
-            <circle cx="50" cy="50" r="44" class="outer-ring"/>
-            <!-- Rotating inner hex -->
-            <polygon points="50,14 80,32 80,68 50,86 20,68 20,32" class="inner-hex"/>
-            <!-- Inner middle ring -->
-            <circle cx="50" cy="50" r="20" stroke="rgba(137,220,235,0.3)" stroke-width="0.8" fill="none" stroke-dasharray="4 3"/>
-            <!-- Core pulse dot -->
-            <circle cx="50" cy="50" r="4" class="core-dot"/>
-            <!-- Tick marks -->
-            <line x1="50" y1="6"  x2="50" y2="10" stroke="rgba(203,166,247,0.5)" stroke-width="1.5"/>
-            <line x1="50" y1="90" x2="50" y2="94" stroke="rgba(203,166,247,0.5)" stroke-width="1.5"/>
-            <line x1="6"  y1="50" x2="10" y2="50" stroke="rgba(203,166,247,0.5)" stroke-width="1.5"/>
-            <line x1="90" y1="50" x2="94" y2="50" stroke="rgba(203,166,247,0.5)" stroke-width="1.5"/>
-          </svg>
-        </div>
-      </div>
+<section id="about" data-aos="fade-up">
+  <h2 class="section-title">Tentang Saya</h2>
+  <div class="education-card" style="margin-bottom:0; border-left-color: var(--ctp-teal);">
+    <p style="font-size:1.05rem; color:var(--ctp-subtext1); line-height:1.8;">Saya menggabungkan keahlian teknis (perbaikan hardware dan OS, jaringan dasar) dengan pengalaman administrasi operasional dan keuangan. Terbiasa melakukan troubleshooting Linux dan Windows, merawat laptop, PC, dan ponsel, mengelola data, menyusun dokumentasi digital, serta mengotomasi alur kerja kantor dengan teliti.</p>
+  </div>
+</section>
 
-      <div class="loader-text-block">
-        <div class="loader-line"><span class="dim">[SYS]</span> <span class="label">INITIALIZING</span> <span class="val">CV_MODULE_v2.6</span></div>
-        <div class="loader-line"><span class="dim">[NET]</span> RESOLVING STELLAR COORDINATES<span class="val"> ... OK</span></div>
-        <div class="loader-line"><span class="dim">[DAT]</span> LOADING IDENTITY MATRIX<span class="ok"> ✓</span></div>
-        <div class="loader-line"><span class="dim">[GFX]</span> RENDERING GALAXY MESH<span class="ok"> ✓</span></div>
-        <div class="loader-line"><span class="dim">[MOD]</span> KOMPILING PENGALAMAN KERJA<span class="ok"> ✓</span></div>
-        <div class="loader-line"><span class="dim">[MOD]</span> KOMPILING RIWAYAT PENDIDIKAN<span class="ok"> ✓</span></div>
-        <div class="loader-line"><span class="dim">[SEC]</span> HANDSHAKE AUTHENTICATED <span class="val">LEO_WAHATA</span></div>
-        <div class="loader-line"><span class="dim">[SYS]</span> <span class="label">BOOT SEQUENCE COMPLETE</span><span class="ok"> ██</span></div>
-      </div>
-
-      <div style="width:320px;">
-        <div class="loader-bar-wrap">
-          <div class="loader-bar-fill"></div>
-        </div>
-        <div style="display:flex; justify-content:space-between; margin-top:6px;">
-          <span class="loader-status" id="loader-pct">0%</span>
-          <span style="font-family:var(--font-mono); font-size:0.62rem; color:var(--ctp-overlay0); letter-spacing:.1em;">CATPPUCCIN MOCHA</span>
-        </div>
-      </div>
+<section id="pengalaman" data-aos="fade-up">
+  <h2 class="section-title">Pengalaman Kerja & Magang</h2>
+  <div class="cards">
+    <div class="card">
+      <i class="fas fa-server"></i>
+      <h3>IT Support & System Administrator Intern — PT Subah Spinning Mills</h3>
+      <p class="date-label">Oktober 2026</p>
+      <p>OJT di Divisi IT sebagai wakil lulusan terbaik Digital Office BLK Batang. Memelihara infrastruktur IT, memperbaiki printer dan perangkat absensi, mempelajari database (CRUD), Docker, Git, dan Python, serta mengotomasi administrasi dengan Google Workspace dan Autocrat.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-screwdriver-wrench"></i>
+      <h3>Teknisi Komputer & Elektronik — Freelance</h3>
+      <p class="date-label">2024 – Sekarang</p>
+      <p>Memperbaiki laptop, PC, dan ponsel (LCD, baterai, komponen, deep cleaning), instalasi dan optimasi Windows serta Linux, dan menyusun alur kerja serta pengadaan komponen.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-wallet"></i>
+      <h3>Branch Finance Officer — PT Baraka Sarana Tama</h3>
+      <p class="date-label">Juli 2023 – September 2024</p>
+      <p>Mengelola kas masuk dan keluar, penggajian, dan piutang karyawan, menyusun laporan berkala, rekonsiliasi kas dan bank, serta mengarsipkan dokumen transaksi.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-boxes-stacked"></i>
+      <h3>Checker Operational — PT Baraka Sarana Tama</h3>
+      <p class="date-label">Januari 2023 – Juli 2023</p>
+      <p>Mencocokkan fisik barang dengan dokumen pengiriman, melakukan marking dan pelabelan, serta menyelesaikan ketidaksesuaian data maupun kondisi barang.</p>
     </div>
   </div>
+</section>
 
-  <!-- Galaxy canvas (untouched) -->
-  <div id="canvas-container"></div>
+<section id="pendidikan" data-aos="fade-up">
+  <h2 class="section-title">Pendidikan</h2>
+  <div class="education-card">
+    <h3>SMKN 1 Kandeman</h3>
+    <p class="date-label">2016 – 2019</p>
+    <p>Rekayasa Perangkat Lunak</p>
+  </div>
+</section>
 
-  <nav data-aos="fade-down">
+<section id="pelatihan" data-aos="fade-up">
+  <h2 class="section-title">Pelatihan & Kursus</h2>
+  <div class="education-card">
+    <h3>Pelatihan Vokasi Digital Office — BLK Batang</h3>
+    <p class="date-label">2026</p>
+    <p>Perangkat lunak perkantoran, manajemen data lanjut, otomasi dokumen, dan dasar administrasi IT.</p>
+  </div>
+  <div class="education-card">
+    <h3>Teknik Menulis untuk Pemula (Nilai A) — Tempo Institute</h3>
+    <p class="date-label">Juli 2020</p>
+    <p>Penulisan naratif dan komunikasi tertulis.</p>
+  </div>
+  <div class="education-card">
+    <h3>Public Speaking — Ruangguru (Ruangkerja)</h3>
+    <p class="date-label">November 2019</p>
+    <p>Sertifikat No. CERT-AQKHW6U4</p>
+  </div>
+  <div class="education-card">
+    <h3>Belajar Dasar Pemrograman Web — Dicoding Indonesia</h3>
+    <p class="date-label">Oktober 2019</p>
+    <p>HTML, CSS, dan JavaScript dasar.</p>
+  </div>
+  <div class="education-card">
+    <h3>Junior Web Developer (72 JP) — Digital Talent Scholarship, Kominfo & PNJ</h3>
+    <p class="date-label">Juli – Agustus 2019</p>
+    <p>Implementasi UI, OOP, algoritma, struktur data, dan debugging.</p>
+  </div>
+</section>
+
+<section id="organisasi" data-aos="fade-up">
+  <h2 class="section-title">Pengalaman Organisasi</h2>
+  <div class="education-card" style="border-left-color: var(--ctp-green);">
+    <h3>Sekretaris — Majisuka Batang</h3>
+    <p class="date-label">2019 – 2023</p>
+    <p>Memimpin administrasi surat, pencatatan kegiatan, proposal, dan koordinasi operasional.</p>
+  </div>
+  <div class="education-card" style="border-left-color: var(--ctp-green);">
+    <h3>Panitia "Crazy Bizarre Party" — Majisuka Batang</h3>
+    <p class="date-label">2023</p>
+    <p>Perencanaan teknis dan pelaksanaan acara budaya Jepang yang mendatangkan ribuan pengunjung.</p>
+  </div>
+</section>
+
+<section id="skills" data-aos="fade-up">
+  <h2 class="section-title">Keahlian</h2>
+  <div class="cards">
+    <div class="card"><h3>IT Hardware & Repair</h3><p>Troubleshooting hardware dan software, ganti komponen (LCD, baterai, storage), perawatan thermal, diagnosa laptop, PC, dan ponsel.</p></div>
+    <div class="card"><h3>OS & System Admin</h3><p>Linux, Windows, CLI, systemd dan bootloader, VNC Remote Desktop.</p></div>
+    <div class="card"><h3>Network & Dev Tools</h3><p>Jaringan dasar, konfigurasi AP/ONT, Python, HTML/CSS/JS dasar, PHP, SQL, Git/GitHub, Docker dasar, Apps Script, Autocrat.</p></div>
+    <div class="card"><h3>Finance & Admin</h3><p>Manajemen kas, rekonsiliasi, pengarsipan, Microsoft Office, Google Workspace.</p></div>
+    <div class="card"><h3>Kompetensi Inti</h3><p>Pemecahan masalah analitis, teliti, cepat beradaptasi, manajemen risiko operasional.</p></div>
+  </div>
+</section>
+
+<section id="contact" data-aos="fade-up">
+  <h2 class="section-title">Kontak</h2>
+  <p style="text-align:center; margin-bottom:30px; color:var(--ctp-subtext0);">Silakan hubungi saya melalui email, LinkedIn, atau GitHub:</p>
+  <div class="contact-links">
+    <a href="mailto:wahatta.leo@proton.me"><i class="fas fa-envelope"></i> Email</a>
+    <a href="https://www.linkedin.com/in/leowahata" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="https://github.com/leowahatta" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+  </div>
+</section>
+<footer>&copy; 2026 <span>Leo Wahata</span> — Curriculum Vitae</footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+setTimeout(()=>document.getElementById('loader').classList.add('hidden'),3300);
+if(window.AOS)AOS.init({once:true,duration:1000});else document.querySelectorAll('[data-aos]').forEach(e=>e.removeAttribute('data-aos'));
+const menu=document.querySelector('.nav-links');
+document.querySelector('.hamburger').onclick=()=>menu.classList.toggle('active');
+menu.onclick=()=>menu.classList.remove('active');
+if(window.THREE){
+const N=90000,R=15,scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,.1,100);
+const ren=new THREE.WebGLRenderer({antialias:true});
+const size=()=>{cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();ren.setSize(innerWidth,innerHeight)};
+ren.setPixelRatio(Math.min(devicePixelRatio,2));size();addEventListener('resize',size);
+document.getElementById('canvas-container').appendChild(ren.domElement);
+const pos=new Float32Array(N*3),col=new Float32Array(N*3),spd=new Float32Array(N);
+const inC=new THREE.Color('#ffe6b3'),outC=new THREE.Color('#ff4b5c'),neb=new THREE.Color('#2b0516');
+const rnd=r=>Math.pow(Math.random(),4.5)*(Math.random()<.5?1:-1)*.55*r;
+for(let i=0;i<N;i++){
+const r=Math.random()*R,a=(i%3)/3*Math.PI*2+r;
+pos.set([Math.cos(a)*r+rnd(r),rnd(r)-1.5,Math.sin(a)*r+rnd(r)],i*3);
+const c=inC.clone();r<R*.25?c.lerp(neb,r/(R*.25)):c.lerp(outC,r/R);
+col.set([c.r,c.g,c.b],i*3);spd[i]=(.35/(r+.5)+.02)*.007;}
+const geo=new THREE.BufferGeometry();
+geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+geo.setAttribute('color',new THREE.BufferAttribute(col,3));
+const pts=new THREE.Points(geo,new THREE.PointsMaterial({size:.015,depthWrite:false,blending:THREE.AdditiveBlending,vertexColors:true}));
+scene.add(pts);
+const clock=new THREE.Clock();let y=scrollY;
+(function loop(){
+requestAnimationFrame(loop);y+=(scrollY-y)*.05;const u=y*.0012;
+cam.position.set(0,14-u*1.5,19-u*.5);cam.lookAt(0,-1-u*.8,0);
+for(let i=0;i<N;i++){const x=pos[i*3],z=pos[i*3+2],c=Math.cos(spd[i]),s=Math.sin(spd[i]);pos[i*3]=x*c-z*s;pos[i*3+2]=x*s+z*c;}
+geo.attributes.position.needsUpdate=true;pts.rotation.y=clock.getElapsedTime()*.01+u*.15;
+ren.render(scene,cam);})();}
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curriculum Vitae - Leo Wahata</title>
+<meta name="description"> sampai </script> milik JSON-LD ===== -->
+<meta name="description" content="CV Leo Wahata - IT Support dan Administrasi Sistem, berpengalaman di administrasi keuangan dan operasional.">
+<meta name="keywords" content="Leo Wahata, CV, IT Support, System Administrator, Linux, Teknisi Komputer, Digital Office, Pekalongan">
+<meta name="author" content="Leo Wahata">
+<link rel="canonical" href="https://leowahatta.github.io/CV_LeoWahatta/">
+<meta property="og:title" content="Curriculum Vitae - Leo Wahata">
+<meta property="og:description" content="IT Support dan Administrasi Sistem, berpengalaman di administrasi keuangan dan operasional.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://leowahatta.github.io/CV_LeoWahatta/">
+<meta property="og:image" content="https://leowahatta.github.io/CV_LeoWahatta/img/Thumbnail.jpg">
+<meta property="og:site_name" content="Leo Wahata CV">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curriculum Vitae - Leo Wahata">
+<meta name="twitter:description" content="IT Support dan Administrasi Sistem, berpengalaman di administrasi keuangan dan operasional.">
+<meta name="twitter:image" content="https://leowahatta.github.io/CV_LeoWahatta/img/Thumbnail.jpg">
+<link rel="icon" type="image/png" href="https://leowahatta.github.io/CV_LeoWahatta/img/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Leo Wahata",
+  "url": "https://leowahatta.github.io/CV_LeoWahatta/",
+  "sameAs": ["https://www.linkedin.com/in/leowahata", "https://github.com/leowahatta"],
+  "jobTitle": "IT Support & System Administrator"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<style>
+:root{--ctp-mauve:#cba6f7;--ctp-peach:#fab387;--ctp-green:#a6e3a1;--ctp-teal:#94e2d5;--ctp-sky:#89dceb;--ctp-lavender:#b4befe;--ctp-text:#cdd6f4;--ctp-subtext1:#bac2de;--ctp-subtext0:#a6adc8;--ctp-overlay2:#9399b2;--ctp-overlay0:#6c7086;--ctp-surface2:#585b70;--ctp-surface0:#313244;--ctp-crust:#11111b;--mono:'Share Tech Mono',monospace}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--ctp-crust);color:var(--ctp-text);line-height:1.6;overflow-x:hidden}
+#loader{position:fixed;inset:0;z-index:9999;background:var(--ctp-crust);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:.7s}
+#loader.hidden{opacity:0;visibility:hidden}
+#loader:after{content:'';position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--ctp-mauve),transparent);animation:beam 2s linear infinite}
+@keyframes beam{from{top:0}to{top:100%}}
+.hex{width:100px;animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.boot{font:.72rem/1.7 var(--mono);color:var(--ctp-overlay2);width:min(320px,90vw)}
+.boot div{opacity:0;animation:show .4s forwards}@keyframes show{to{opacity:1}}
+.boot div:nth-child(2){animation-delay:.5s}.boot div:nth-child(3){animation-delay:1s}.boot div:nth-child(4){animation-delay:1.5s}.boot div:nth-child(5){animation-delay:2s}.boot div:nth-child(6){animation-delay:2.4s}
+.boot b{font-weight:400;color:var(--ctp-green)}
+.bar{width:min(320px,90vw);height:3px;background:var(--ctp-surface0)}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ctp-mauve),var(--ctp-sky));animation:fill 2.8s forwards}@keyframes fill{from{width:0}to{width:100%}}
+#canvas-container{position:fixed;inset:0;z-index:-1;pointer-events:none}
+nav{position:sticky;top:0;z-index:1000;padding:15px 0;background:rgba(17,17,27,.75);backdrop-filter:blur(12px);border-bottom:1px solid rgba(203,166,247,.1)}
+.nav-container{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:auto;padding:0 20px}
+.logo{font:1.1rem var(--mono);color:var(--ctp-mauve);letter-spacing:2px}.logo:before{content:'> ';color:var(--ctp-peach)}
+.hamburger{display:none;font-size:1.5rem;cursor:pointer}
+.nav-links{display:flex;gap:30px}.nav-links a{font:.85rem var(--mono);color:var(--ctp-subtext0);text-decoration:none}.nav-links a:hover{color:var(--ctp-mauve)}
+@media(max-width:768px){.hamburger{display:block}.nav-links{display:none;position:absolute;top:100%;left:0;width:100%;flex-direction:column;text-align:center;padding:20px 0;background:rgba(17,17,27,.97)}.nav-links.active{display:flex}header h1{font-size:2.6rem}}
+header{padding:150px 20px 100px;text-align:center}header h1{font-size:3.5rem;text-shadow:0 0 40px rgba(203,166,247,.25)}header h1 span{color:var(--ctp-mauve)}
+header p{color:var(--ctp-subtext1);max-width:650px;margin:15px auto 0}
+section{max-width:1100px;margin:auto;padding:60px 20px;scroll-margin-top:50px}
+.section-title{font:1.4rem var(--mono);color:var(--ctp-mauve);margin-bottom:40px}.section-title:before{content:'// ';color:var(--ctp-overlay0)}
+.section-title:after{content:'';display:block;width:60px;height:2px;margin-top:10px;background:linear-gradient(90deg,var(--ctp-mauve),transparent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px}
+.card,.education-card{background:rgba(30,30,46,.7);backdrop-filter:blur(10px);border:1px solid rgba(203,166,247,.08);border-radius:10px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:rgba(203,166,247,.3)}
+.card i{font-size:1.6rem;color:var(--ctp-peach);margin-bottom:14px}.card h3{font-size:1.1rem;margin-bottom:10px}.card p,.education-card p{color:var(--ctp-subtext0)}
+.education-card{border-left:3px solid var(--ctp-mauve);margin-bottom:18px}.education-card:hover{border-left-color:var(--ctp-peach)}.education-card h3{color:var(--ctp-lavender)}
+.date-label{font:.8rem var(--mono);margin-bottom:6px}p.date-label{color:var(--ctp-peach)}
+.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:20px}
+.contact-links a{font:.85rem var(--mono);color:var(--ctp-subtext1);text-decoration:none;padding:12px 28px;border-radius:30px;border:1px solid rgba(203,166,247,.18);background:rgba(30,30,46,.7)}.contact-links a:hover{background:var(--ctp-mauve);color:var(--ctp-crust)}
+footer{text-align:center;padding:40px;color:var(--ctp-overlay0);font:.85rem var(--mono)}footer span{color:var(--ctp-mauve)}
+</style>
+</head>
+<body>
+<div id="loader">
+<svg class="hex" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="44" stroke="#cba6f7" stroke-dasharray="8 4"/><polygon points="50,14 80,32 80,68 50,86 20,68 20,32" stroke="#fab387"/><circle cx="50" cy="50" r="5" fill="#89dceb"/></svg>
+<div class="boot"><div>[SYS] INITIALIZING CV_MODULE_v2.6</div><div>[GFX] RENDERING GALAXY MESH <b>✓</b></div><div>[MOD] KOMPILING PENGALAMAN KERJA <b>✓</b></div><div>[MOD] KOMPILING RIWAYAT PENDIDIKAN <b>✓</b></div><div>[SEC] HANDSHAKE AUTHENTICATED <b>LEO_WAHATA</b></div><div>[SYS] BOOT SEQUENCE COMPLETE <b>██</b></div></div>
+<div class="bar"><i></i></div></div>
+<div id="canvas-container"></div>
+<nav><div class="nav-container"><div class="logo">leo.wahata</div><div class="hamburger"><i class="fas fa-bars"></i></div><div class="nav-links"><a href="#about">tentang</a><a href="#pengalaman">pengalaman</a><a href="#pendidikan">pendidikan</a><a href="#pelatihan">pelatihan</a><a href="#skills">keahlian</a><a href="#contact">kontak</a></div></div></nav>
+<header> sampai tepat sebelum <footer> ===== -->
+<header>
+  <h1 data-aos="fade-up"><span>Leo</span> Wahata</h1>
+  <p data-aos="fade-up" data-aos-delay="200">IT Support dan Administrasi Sistem, dengan pengalaman di administrasi keuangan dan operasional. Berbasis di Pekalongan, Jawa Tengah.</p>
+</header>
+
+<section id="about" data-aos="fade-up">
+  <h2 class="section-title">Tentang Saya</h2>
+  <div class="education-card" style="margin-bottom:0; border-left-color: var(--ctp-teal);">
+    <p style="font-size:1.05rem; color:var(--ctp-subtext1); line-height:1.8;">Saya menggabungkan keahlian teknis (perbaikan hardware dan OS, jaringan dasar) dengan pengalaman administrasi operasional dan keuangan. Terbiasa melakukan troubleshooting Linux dan Windows, merawat laptop, PC, dan ponsel, mengelola data, menyusun dokumentasi digital, serta mengotomasi alur kerja kantor dengan teliti.</p>
+  </div>
+</section>
+
+<section id="pengalaman" data-aos="fade-up">
+  <h2 class="section-title">Pengalaman Kerja & Magang</h2>
+  <div class="cards">
+    <div class="card">
+      <i class="fas fa-server"></i>
+      <h3>IT Support & System Administrator Intern — PT Subah Spinning Mills</h3>
+      <p class="date-label">Oktober 2026</p>
+      <p>OJT di Divisi IT sebagai wakil lulusan terbaik Digital Office BLK Batang. Memelihara infrastruktur IT, memperbaiki printer dan perangkat absensi, mempelajari database (CRUD), Docker, Git, dan Python, serta mengotomasi administrasi dengan Google Workspace dan Autocrat.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-screwdriver-wrench"></i>
+      <h3>Teknisi Komputer & Elektronik — Freelance</h3>
+      <p class="date-label">2024 – Sekarang</p>
+      <p>Memperbaiki laptop, PC, dan ponsel (LCD, baterai, komponen, deep cleaning), instalasi dan optimasi Windows serta Linux, dan menyusun alur kerja serta pengadaan komponen.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-wallet"></i>
+      <h3>Branch Finance Officer — PT Baraka Sarana Tama</h3>
+      <p class="date-label">Juli 2023 – September 2024</p>
+      <p>Mengelola kas masuk dan keluar, penggajian, dan piutang karyawan, menyusun laporan berkala, rekonsiliasi kas dan bank, serta mengarsipkan dokumen transaksi.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-boxes-stacked"></i>
+      <h3>Checker Operational — PT Baraka Sarana Tama</h3>
+      <p class="date-label">Januari 2023 – Juli 2023</p>
+      <p>Mencocokkan fisik barang dengan dokumen pengiriman, melakukan marking dan pelabelan, serta menyelesaikan ketidaksesuaian data maupun kondisi barang.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pendidikan" data-aos="fade-up">
+  <h2 class="section-title">Pendidikan</h2>
+  <div class="education-card">
+    <h3>SMKN 1 Kandeman</h3>
+    <p class="date-label">2016 – 2019</p>
+    <p>Rekayasa Perangkat Lunak</p>
+  </div>
+</section>
+
+<section id="pelatihan" data-aos="fade-up">
+  <h2 class="section-title">Pelatihan & Kursus</h2>
+  <div class="education-card">
+    <h3>Pelatihan Vokasi Digital Office — BLK Batang</h3>
+    <p class="date-label">2026</p>
+    <p>Perangkat lunak perkantoran, manajemen data lanjut, otomasi dokumen, dan dasar administrasi IT.</p>
+  </div>
+  <div class="education-card">
+    <h3>Teknik Menulis untuk Pemula (Nilai A) — Tempo Institute</h3>
+    <p class="date-label">Juli 2020</p>
+    <p>Penulisan naratif dan komunikasi tertulis.</p>
+  </div>
+  <div class="education-card">
+    <h3>Public Speaking — Ruangguru (Ruangkerja)</h3>
+    <p class="date-label">November 2019</p>
+    <p>Sertifikat No. CERT-AQKHW6U4</p>
+  </div>
+  <div class="education-card">
+    <h3>Belajar Dasar Pemrograman Web — Dicoding Indonesia</h3>
+    <p class="date-label">Oktober 2019</p>
+    <p>HTML, CSS, dan JavaScript dasar.</p>
+  </div>
+  <div class="education-card">
+    <h3>Junior Web Developer (72 JP) — Digital Talent Scholarship, Kominfo & PNJ</h3>
+    <p class="date-label">Juli – Agustus 2019</p>
+    <p>Implementasi UI, OOP, algoritma, struktur data, dan debugging.</p>
+  </div>
+</section>
+
+<section id="organisasi" data-aos="fade-up">
+  <h2 class="section-title">Pengalaman Organisasi</h2>
+  <div class="education-card" style="border-left-color: var(--ctp-green);">
+    <h3>Sekretaris — Majisuka Batang</h3>
+    <p class="date-label">2019 – 2023</p>
+    <p>Memimpin administrasi surat, pencatatan kegiatan, proposal, dan koordinasi operasional.</p>
+  </div>
+  <div class="education-card" style="border-left-color: var(--ctp-green);">
+    <h3>Panitia "Crazy Bizarre Party" — Majisuka Batang</h3>
+    <p class="date-label">2023</p>
+    <p>Perencanaan teknis dan pelaksanaan acara budaya Jepang yang mendatangkan ribuan pengunjung.</p>
+  </div>
+</section>
+
+<section id="skills" data-aos="fade-up">
+  <h2 class="section-title">Keahlian</h2>
+  <div class="cards">
+    <div class="card"><h3>IT Hardware & Repair</h3><p>Troubleshooting hardware dan software, ganti komponen (LCD, baterai, storage), perawatan thermal, diagnosa laptop, PC, dan ponsel.</p></div>
+    <div class="card"><h3>OS & System Admin</h3><p>Linux, Windows, CLI, systemd dan bootloader, VNC Remote Desktop.</p></div>
+    <div class="card"><h3>Network & Dev Tools</h3><p>Jaringan dasar, konfigurasi AP/ONT, Python, HTML/CSS/JS dasar, PHP, SQL, Git/GitHub, Docker dasar, Apps Script, Autocrat.</p></div>
+    <div class="card"><h3>Finance & Admin</h3><p>Manajemen kas, rekonsiliasi, pengarsipan, Microsoft Office, Google Workspace.</p></div>
+    <div class="card"><h3>Kompetensi Inti</h3><p>Pemecahan masalah analitis, teliti, cepat beradaptasi, manajemen risiko operasional.</p></div>
+  </div>
+</section>
+
+<section id="contact" data-aos="fade-up">
+  <h2 class="section-title">Kontak</h2>
+  <p style="text-align:center; margin-bottom:30px; color:var(--ctp-subtext0);">Silakan hubungi saya melalui email, LinkedIn, atau GitHub:</p>
+  <div class="contact-links">
+    <a href="mailto:wahatta.leo@proton.me"><i class="fas fa-envelope"></i> Email</a>
+    <a href="https://www.linkedin.com/in/leowahata" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="https://github.com/leowahatta" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+  </div>
+</section>
+<footer>&copy; 2026 <span>Leo Wahata</span> — Curriculum Vitae</footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+setTimeout(()=>document.getElementById('loader').classList.add('hidden'),3300);
+if(window.AOS)AOS.init({once:true,duration:1000});else document.querySelectorAll('[data-aos]').forEach(e=>e.removeAttribute('data-aos'));
+const menu=document.querySelector('.nav-links');
+document.querySelector('.hamburger').onclick=()=>menu.classList.toggle('active');
+menu.onclick=()=>menu.classList.remove('active');
+if(window.THREE){
+const N=90000,R=15,scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,.1,100);
+const ren=new THREE.WebGLRenderer({antialias:true});
+const size=()=>{cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();ren.setSize(innerWidth,innerHeight)};
+ren.setPixelRatio(Math.min(devicePixelRatio,2));size();addEventListener('resize',size);
+document.getElementById('canvas-container').appendChild(ren.domElement);
+const pos=new Float32Array(N*3),col=new Float32Array(N*3),spd=new Float32Array(N);
+const inC=new THREE.Color('#ffe6b3'),outC=new THREE.Color('#ff4b5c'),neb=new THREE.Color('#2b0516');
+const rnd=r=>Math.pow(Math.random(),4.5)*(Math.random()<.5?1:-1)*.55*r;
+for(let i=0;i<N;i++){
+const r=Math.random()*R,a=(i%3)/3*Math.PI*2+r;
+pos.set([Math.cos(a)*r+rnd(r),rnd(r)-1.5,Math.sin(a)*r+rnd(r)],i*3);
+const c=inC.clone();r<R*.25?c.lerp(neb,r/(R*.25)):c.lerp(outC,r/R);
+col.set([c.r,c.g,c.b],i*3);spd[i]=(.35/(r+.5)+.02)*.007;}
+const geo=new THREE.BufferGeometry();
+geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+geo.setAttribute('color',new THREE.BufferAttribute(col,3));
+const pts=new THREE.Points(geo,new THREE.PointsMaterial({size:.015,depthWrite:false,blending:THREE.AdditiveBlending,vertexColors:true}));
+scene.add(pts);
+const clock=new THREE.Clock();let y=scrollY;
+(function loop(){
+requestAnimationFrame(loop);y+=(scrollY-y)*.05;const u=y*.0012;
+cam.position.set(0,14-u*1.5,19-u*.5);cam.lookAt(0,-1-u*.8,0);
+for(let i=0;i<N;i++){const x=pos[i*3],z=pos[i*3+2],c=Math.cos(spd[i]),s=Math.sin(spd[i]);pos[i*3]=x*c-z*s;pos[i*3+2]=x*s+z*c;}
+geo.attributes.position.needsUpdate=true;pts.rotation.y=clock.getElapsedTime()*.01+u*.15;
+ren.render(scene,cam);})();}
+</script>
+</body>
+</html>
+="fade-down">
     <div class="nav-container">
       <div class="logo">leo.wahata</div>
       <div class="hamburger" onclick="toggleMenu()">
